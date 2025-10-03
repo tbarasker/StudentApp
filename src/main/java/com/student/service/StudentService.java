@@ -3,6 +3,7 @@ package com.student.service;
 import java.util.List;
 
 import com.student.dto.StudentRequestDto;
+import com.student.exception.UserNotFoundException;
 
 public interface StudentService {
 

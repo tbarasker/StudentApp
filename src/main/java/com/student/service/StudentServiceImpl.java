@@ -10,6 +10,7 @@ import org.springframework.stereotype.Service;
 
 import com.student.dto.StudentRequestDto;
 import com.student.entities.StudentEntity;
+import com.student.exception.UserNotFoundException;
 import com.student.repository.StudentRepository;
 
 @Service
@@ -41,8 +42,8 @@ public class StudentServiceImpl implements StudentService {
 	public StudentRequestDto getStudentById(Long studentid) {
 		Optional<StudentEntity> optional = studentRepository.findById(studentid);
 		StudentEntity studentEntity = optional.get();
-		StudentRequestDto studentRequestDto = modelMapper.map(studentEntity, StudentRequestDto.class);
-		return studentRequestDto;
+		    StudentRequestDto studentRequestDto = modelMapper.map(studentEntity, StudentRequestDto.class);
+	        return studentRequestDto;
 	}
 
 	@Override
